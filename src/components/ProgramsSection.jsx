@@ -147,7 +147,7 @@ export default function ProgramsSection({ onApplyNow }) {
                 <strong>Mode:</strong> Live Online
               </span>
               <span>
-                <strong>Fee:</strong> Rs. 50,000
+                <strong>Fee:</strong> Rs. 50,000/-  + GST
               </span>
             </div>
              <div className="program-meta">
@@ -226,7 +226,7 @@ export default function ProgramsSection({ onApplyNow }) {
                 <strong>Mode:</strong> Live Online
               </span>
               <span>
-                <strong>Fee:</strong> Rs. 85,000
+                <strong>Fee:</strong> Rs. 85,000/-  + GST
               </span>
             </div>
              <div className="program-meta">

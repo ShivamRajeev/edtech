@@ -30,6 +30,44 @@ export default function WhyChooseUsSection() {
           ))}
         </div>
 
+        <section className="why-testimonials" aria-labelledby="why-testimonials-title">
+          <div className="section-head reveal">
+            <p className="eyebrow">Student Testimonials</p>
+            <h2 id="why-testimonials-title">Real Stories. Real Career Progress.</h2>
+          </div>
+          <div className="why-testimonial-grid">
+            <figure className="why-testimonial-card reveal">
+              <h3>Placement Success</h3>
+              <img
+                src="/placement/placementSuccess.jpeg"
+                alt="Career Dekho celebrates Sumit's successful placement"
+                loading="lazy"
+              />
+            </figure>
+            <div className="why-testimonial-card why-video-card reveal">
+              <h3>Student Video Testimonial</h3>
+              <a
+                className="why-testimonial-video"
+                href="https://www.youtube.com/shorts/8NE0RGXDqYA"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Watch the student testimonial on YouTube (opens in a new tab)"
+              >
+                <img
+                  className="why-video-thumbnail"
+                  src="https://img.youtube.com/vi/8NE0RGXDqYA/hqdefault.jpg"
+                  alt="Preview of the student testimonial video"
+                  loading="lazy"
+                />
+                <span className="why-video-overlay" aria-hidden="true">
+                  <span className="why-video-play" />
+                  <span>Watch on YouTube</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </section>
+
         <div className="certificate-credential reveal">
           <button
             type="button"
